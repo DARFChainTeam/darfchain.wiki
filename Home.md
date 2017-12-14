@@ -1,11 +1,11 @@
 Welcome to the darfchain wiki!
 DARFChain:
 
-Infrastructure to build Indigo 1 organizations
+* Infrastructure to build  "Indigo"  tokenomy organizations
 
-InterPlanetary Ecosystem for make trusting and secure business
+* InterPlanetary Ecosystem for make trusting and secure business
 
-without fiat currencies
+* without fiat currencies
 
 We build the infrastructure of the culture of synthesis, the emerging indigo-economy, the eco-
 system for the successful implementation of any kind of projects and the self-realization of
